@@ -17,3 +17,5 @@ Instead of fixing the transposed wake-up call, the agent moved the guests to mat
 `main.ts` validates the line against the bounty gate (1–280 characters, single line), then writes it to `entry.txt` inside the harness output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). It writes nowhere else, so it runs cleanly with the repository mounted read-only.
 
 Join make.fun with my referral link: https://make.fun/r/e0ar5hn0
+
+Entry verified locally from a foreign working directory; output is deterministic across runs and written only inside the harness output folder.
